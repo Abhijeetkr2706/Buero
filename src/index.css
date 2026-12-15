@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bureau-black: #141415;
+  --color-bureau-white: #FFFFFF;
+  --color-paper-ivory: #F3F4EF;
+  --color-stone-grey: #8A817C;
+  --color-dusty-mauve: #7C606B;
+
+  --font-display: "Michroma", "Archivo", sans-serif;
+  --font-sans: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #FFFFFF;
+    color: #141415;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 4rem;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #7C606B;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Specular glass sweep layer for scroll-driven bottle animation */
+.bottle-glint-sheen {
+  background: linear-gradient(
+    112deg,
+    transparent 24%,
+    rgba(255, 255, 255, 0.42) 48%,
+    rgba(255, 255, 255, 0.14) 56%,
+    transparent 74%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "BEURO — The Bureau of Scent",
+  "description": "An occasion-based luxury fragrance house where three master perfumers independently interpret the same moment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
